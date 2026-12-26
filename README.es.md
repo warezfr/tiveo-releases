@@ -2,7 +2,7 @@
 
 # Tiveo
 
-**Un reproductor IPTV rápido y pensado para el mando a distancia, para Android TV y Google TV, con interfaces táctiles para tabletas y teléfonos. Totalmente gratis.**
+**Un reproductor IPTV rápido y pensado para el mando a distancia, para Android TV y Google TV, con interfaces táctiles para tabletas y teléfonos, y una aplicación nativa para Mac. Totalmente gratis.**
 
 [![Última versión](https://img.shields.io/github/v/release/warezfr/tiveo-releases?label=release)](https://github.com/warezfr/tiveo-releases/releases/latest)
 [![Descargas](https://img.shields.io/github/downloads/warezfr/tiveo-releases/total?label=downloads)](https://github.com/warezfr/tiveo-releases/releases)
@@ -18,7 +18,7 @@
   <a href="https://youtu.be/2_JoVCULfbs"><b>▶ Ver la presentación de 22 segundos</b></a>
 </p>
 
-Tiveo es un reproductor IPTV pensado para el salón. Tú aportas tu suscripción, la añades una sola vez y obtienes una pantalla de inicio limpia, TV en directo con guía completa, reproducción de programas ya emitidos (replay), películas, series y deportes, todo manejado con el mando a distancia. La misma aplicación también funciona en teléfonos Android con interfaz táctil. En las tabletas Android tiene su propio diseño, con un menú lateral. Una aplicación para Mac está en preparación.
+Tiveo es un reproductor IPTV pensado para el salón. Tú aportas tu suscripción, la añades una sola vez y obtienes una pantalla de inicio limpia, TV en directo con guía completa, reproducción de programas ya emitidos (replay), películas, series y deportes, todo manejado con el mando a distancia. La misma aplicación también funciona en teléfonos Android con interfaz táctil. En las tabletas Android tiene su propio diseño, con un menú lateral. También hay una aplicación nativa para Mac.
 
 Tiveo es solo un reproductor. No incluye canales, listas de reproducción ni contenido.
 
@@ -30,7 +30,7 @@ Descarga el último APK desde la **[página de Releases](https://github.com/ware
 | --- | --- |
 | Android TV, Google TV, teléfono Android | `Tiveo-<version>.apk` |
 | Tableta Android | `Tiveo-tablette-<version>.apk` |
-| Mac | Aún no disponible, en desarrollo |
+| Mac (chip de Apple) | `Tiveo-Mac-<version>.dmg` |
 
 Tiveo es totalmente gratis: sin precio ni compras dentro de la app.
 
@@ -179,9 +179,24 @@ En una tableta, descarga el archivo cuyo nombre contiene `tablette` e instálalo
   </tr>
 </table>
 
-### En tu Mac (en desarrollo)
+### En tu Mac
 
-Se está desarrollando una aplicación nativa para Mac, con el mismo menú lateral que en las tabletas. Todavía no se puede descargar; se anunciará aquí cuando esté lista.
+Una aplicación nativa para Mac, con el mismo menú lateral que en las tabletas.
+
+- Inicio, Directo, Guía, Películas, Series, Deportes, Replay, Búsqueda y Ajustes
+- Pantalla completa, ventana flotante, elección de audio y subtítulos, control con el teclado
+- Fuentes Xtream, M3U y Stalker, perfiles y código parental
+
+Descarga el archivo cuyo nombre contiene `Mac`, ábrelo y arrastra Tiveo a Aplicaciones. Necesitas un Mac con chip de Apple (M1 o posterior) y **macOS 15 o posterior**. La aplicación está disponible en francés e inglés.
+
+La aplicación no está notarizada por Apple, por lo que macOS la bloquea la primera vez que la abres. Ve a Ajustes del Sistema > Privacidad y seguridad y haz clic en «Abrir igualmente» junto a Tiveo. Solo hay que hacerlo una vez. La aplicación para Mac no se actualiza sola: descarga las versiones nuevas desde la página de versiones.
+
+<table>
+  <tr>
+    <td><img src="screenshots/mac-home.jpg" alt="Tiveo en un Mac: menú lateral, título destacado a pantalla completa y canales en directo" width="100%"></td>
+    <td><img src="screenshots/mac-live.jpg" alt="TV en directo en un Mac: lista de canales a la izquierda, detalles del programa a la derecha" width="100%"></td>
+  </tr>
+</table>
 
 ## Fuentes compatibles
 
@@ -197,6 +212,7 @@ Puedes añadir varias fuentes, definir una por defecto y cambiar entre ellas des
 ## Requisitos
 
 - Un dispositivo Android TV o Google TV, o un teléfono o una tableta Android, con **Android 8.0 o posterior**
+- O un Mac con chip de Apple y **macOS 15 o posterior**
 - Un mando a distancia con cruceta (D-pad) para usarlo en la tele
 - Conexión a internet y una suscripción o lista IPTV que tengas derecho a usar
 

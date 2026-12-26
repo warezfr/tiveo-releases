@@ -2,7 +2,7 @@
 
 # Tiveo
 
-**A fast, remote-first IPTV player for Android TV and Google TV, with touch interfaces for tablets and phones. Completely free.**
+**A fast, remote-first IPTV player for Android TV and Google TV, with touch interfaces for tablets and phones, and a native Mac app. Completely free.**
 
 [![Latest release](https://img.shields.io/github/v/release/warezfr/tiveo-releases?label=release)](https://github.com/warezfr/tiveo-releases/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/warezfr/tiveo-releases/total?label=downloads)](https://github.com/warezfr/tiveo-releases/releases)
@@ -18,7 +18,7 @@
   <a href="https://youtu.be/2_JoVCULfbs"><b>▶ Watch the 22-second tour</b></a>
 </p>
 
-Tiveo is an IPTV player built for the living room. You bring your own subscription, add it once, and get a clean home screen, live TV with a full guide, replay, movies, series and sports, all driven by the remote. The same app also runs on Android phones with a touch interface. On Android tablets, it has its own layout with a side menu. A Mac app is in the works.
+Tiveo is an IPTV player built for the living room. You bring your own subscription, add it once, and get a clean home screen, live TV with a full guide, replay, movies, series and sports, all driven by the remote. The same app also runs on Android phones with a touch interface. On Android tablets, it has its own layout with a side menu. There is also a native Mac app.
 
 Tiveo is a player only. It includes no channels, playlists or content.
 
@@ -30,7 +30,7 @@ Get the latest APK from the **[Releases page](https://github.com/warezfr/tiveo-r
 | --- | --- |
 | Android TV, Google TV, Android phone | `Tiveo-<version>.apk` |
 | Android tablet | `Tiveo-tablette-<version>.apk` |
-| Mac | Not available yet, in development |
+| Mac (Apple silicon) | `Tiveo-Mac-<version>.dmg` |
 
 Tiveo is completely free: no price, no in-app purchase.
 
@@ -179,9 +179,24 @@ On a tablet, download the file whose name contains `tablette` and install it. If
   </tr>
 </table>
 
-### On your Mac (in development)
+### On your Mac
 
-A native Mac app is being built, with the same side menu as on tablets. It is not available for download yet; it will be announced here when it is ready.
+A native Mac app, with the same side menu as on tablets.
+
+- Home, Live, Guide, Movies, Series, Sports, Replay, Search and Settings
+- Full screen, floating window, audio and subtitle choice, keyboard controls
+- Xtream, M3U and Stalker sources, profiles and parental code
+
+Download the file whose name contains `Mac`, open it and drag Tiveo into Applications. It needs a Mac with Apple silicon (M1 or later) and **macOS 15 or later**.
+
+The app is not notarized by Apple, so macOS blocks it the first time you open it. Go to System Settings > Privacy & Security and click "Open Anyway" next to Tiveo. You only do this once. The Mac app does not update itself: download new versions from the Releases page.
+
+<table>
+  <tr>
+    <td><img src="screenshots/mac-home.jpg" alt="Tiveo on a Mac: side menu, full-screen featured title and live channels" width="100%"></td>
+    <td><img src="screenshots/mac-live.jpg" alt="Live TV on a Mac: channel list on the left, programme details on the right" width="100%"></td>
+  </tr>
+</table>
 
 ## Supported sources
 
@@ -197,6 +212,7 @@ You can add several sources, set a default and switch between them from the page
 ## Requirements
 
 - Android TV or Google TV device, or an Android phone or tablet, running **Android 8.0 or later**
+- Or a Mac with Apple silicon running **macOS 15 or later**
 - A remote with a D-pad for TV use
 - An internet connection and an IPTV subscription or playlist that you are entitled to use
 
