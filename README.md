@@ -2,7 +2,7 @@
 
 # Tiveo
 
-**A fast, remote-first IPTV player for Android TV and Google TV. Completely free.**
+**A fast, remote-first IPTV player for Android TV and Google TV, with touch interfaces for tablets and phones. Completely free.**
 
 [![Latest release](https://img.shields.io/github/v/release/warezfr/tiveo-releases?label=release)](https://github.com/warezfr/tiveo-releases/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/warezfr/tiveo-releases/total?label=downloads)](https://github.com/warezfr/tiveo-releases/releases)
@@ -18,13 +18,19 @@
   <a href="https://youtu.be/2_JoVCULfbs"><b>▶ Watch the 22-second tour</b></a>
 </p>
 
-Tiveo is an IPTV player built for the living room. You bring your own subscription, add it once, and get a clean home screen, live TV with a full guide, replay, movies, series and sports, all driven by the remote. The same app also runs on Android phones with a touch interface.
+Tiveo is an IPTV player built for the living room. You bring your own subscription, add it once, and get a clean home screen, live TV with a full guide, replay, movies, series and sports, all driven by the remote. The same app also runs on Android phones with a touch interface. On Android tablets, it has its own layout with a side menu. A Mac app is in the works.
 
 Tiveo is a player only. It includes no channels, playlists or content.
 
 ## Download and install
 
 Get the latest APK from the **[Releases page](https://github.com/warezfr/tiveo-releases/releases/latest)**.
+
+| Your device | File to download |
+| --- | --- |
+| Android TV, Google TV, Android phone | `Tiveo-<version>.apk` |
+| Android tablet | `Tiveo-tablette-<version>.apk` |
+| Mac | Not available yet, in development |
 
 Tiveo is completely free: no price, no in-app purchase.
 
@@ -155,6 +161,28 @@ Export your sources, profiles, settings, favorites, history and resume points to
 
 The same APK adapts to phones with bottom navigation (Home, Live, Movies, Series, More), touch versions of the guide, search, replay, sports, profiles and settings, plus picture-in-picture. Tiveo is designed TV-first, so a few TV-specific flows are not available on phones.
 
+### On your tablet
+
+Android tablets get their own interface, built for large touch screens.
+
+- A side menu for Home, Live, Guide, Movies, Series, Sports, Replay and Settings
+- Two panes in landscape: the list on the left, the details on the right
+- Tap a channel to see its programme, tap it again to watch
+- A single pane in portrait
+
+On a tablet, download the file whose name contains `tablette` and install it. If Tiveo 1.9.9 is already installed, install this file over it: your sources, profiles and settings are kept.
+
+<table>
+  <tr>
+    <td><img src="screenshots/tablet-home.jpg" alt="Tiveo on a tablet: side menu, full-screen featured title and live channels" width="100%"></td>
+    <td><img src="screenshots/tablet-live.jpg" alt="Live TV on a tablet: channel list on the left, programme details on the right" width="100%"></td>
+  </tr>
+</table>
+
+### On your Mac (in development)
+
+A native Mac app is being built, with the same side menu as on tablets. It is not available for download yet; it will be announced here when it is ready.
+
 ## Supported sources
 
 | Source | What you get |
@@ -168,7 +196,7 @@ You can add several sources, set a default and switch between them from the page
 
 ## Requirements
 
-- Android TV or Google TV device, or an Android phone, running **Android 8.0 or later**
+- Android TV or Google TV device, or an Android phone or tablet, running **Android 8.0 or later**
 - A remote with a D-pad for TV use
 - An internet connection and an IPTV subscription or playlist that you are entitled to use
 

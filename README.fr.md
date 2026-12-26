@@ -2,7 +2,7 @@
 
 # Tiveo
 
-**Un lecteur IPTV rapide, pensé pour la télécommande, sur Android TV et Google TV. Totalement gratuit.**
+**Un lecteur IPTV rapide, pensé pour la télécommande, sur Android TV et Google TV, avec des interfaces tactiles pour tablettes et téléphones. Totalement gratuit.**
 
 [![Dernière version](https://img.shields.io/github/v/release/warezfr/tiveo-releases?label=version)](https://github.com/warezfr/tiveo-releases/releases/latest)
 [![Téléchargements](https://img.shields.io/github/downloads/warezfr/tiveo-releases/total?label=téléchargements)](https://github.com/warezfr/tiveo-releases/releases)
@@ -18,13 +18,19 @@
   <a href="https://youtu.be/2_JoVCULfbs"><b>▶ Voir la présentation en 22 secondes</b></a>
 </p>
 
-Tiveo est un lecteur IPTV conçu pour le salon. Vous apportez votre propre abonnement, vous l’ajoutez une seule fois, et vous obtenez un écran d’accueil clair, la télévision en direct avec un guide complet, le replay, les films, les séries et les sports, le tout piloté à la télécommande. La même application fonctionne aussi sur les téléphones Android, avec une interface tactile.
+Tiveo est un lecteur IPTV conçu pour le salon. Vous apportez votre propre abonnement, vous l’ajoutez une seule fois, et vous obtenez un écran d’accueil clair, la télévision en direct avec un guide complet, le replay, les films, les séries et les sports, le tout piloté à la télécommande. La même application fonctionne aussi sur les téléphones Android, avec une interface tactile. Sur les tablettes Android, elle a sa propre présentation, avec un menu latéral. Une application Mac est en préparation.
 
 Tiveo est uniquement un lecteur. Il n’inclut ni chaînes, ni listes de lecture, ni contenus.
 
 ## Téléchargement et installation
 
 Récupérez le dernier APK sur la **[page des versions](https://github.com/warezfr/tiveo-releases/releases/latest)**.
+
+| Votre appareil | Fichier à télécharger |
+| --- | --- |
+| Android TV, Google TV, téléphone Android | `Tiveo-<version>.apk` |
+| Tablette Android | `Tiveo-tablette-<version>.apk` |
+| Mac | Pas encore disponible, en préparation |
 
 Tiveo est totalement gratuit : aucun prix, aucun achat dans l’application.
 
@@ -155,6 +161,28 @@ Exportez vos sources, profils, réglages, favoris, historique et points de repri
 
 Le même APK s’adapte aux téléphones, avec une navigation en bas de l’écran (Accueil, Direct, Films, Séries, Plus), des versions tactiles du guide, de la recherche, du replay, des sports, des profils et des réglages, ainsi que l’image dans l’image. Tiveo est conçu d’abord pour la télévision : quelques parcours propres au téléviseur ne sont donc pas disponibles sur téléphone.
 
+### Sur votre tablette
+
+Les tablettes Android ont leur propre interface, pensée pour les grands écrans tactiles.
+
+- Un menu latéral : Accueil, Direct, Programme, Films, Séries, Sports, Replay et Réglages
+- Deux volets en paysage : la liste à gauche, le détail à droite
+- Touchez une chaîne pour voir son programme, touchez-la encore pour la regarder
+- Un seul volet en portrait
+
+Sur tablette, téléchargez le fichier dont le nom contient `tablette`, puis installez-le. Si Tiveo 1.9.9 est déjà installé, installez ce fichier par-dessus : vos sources, profils et réglages sont conservés.
+
+<table>
+  <tr>
+    <td><img src="screenshots/tablet-home.jpg" alt="Tiveo sur tablette : menu latéral, affiche en plein cadre et chaînes en direct" width="100%"></td>
+    <td><img src="screenshots/tablet-live.jpg" alt="Le direct sur tablette : liste des chaînes à gauche, détail du programme à droite" width="100%"></td>
+  </tr>
+</table>
+
+### Sur votre Mac (en préparation)
+
+Une application Mac native est en cours de développement, avec le même menu latéral que sur tablette. Elle n’est pas encore disponible au téléchargement ; elle sera annoncée ici dès qu’elle sera prête.
+
 ## Sources prises en charge
 
 | Source | Ce que vous obtenez |
@@ -168,7 +196,7 @@ Vous pouvez ajouter plusieurs sources, en définir une par défaut et passer de 
 
 ## Configuration requise
 
-- Appareil Android TV ou Google TV, ou téléphone Android, sous **Android 8.0 ou version ultérieure**
+- Appareil Android TV ou Google TV, téléphone ou tablette Android, sous **Android 8.0 ou version ultérieure**
 - Une télécommande avec croix directionnelle pour l’usage sur téléviseur
 - Une connexion internet et un abonnement IPTV ou une liste de lecture que vous avez le droit d’utiliser
 
